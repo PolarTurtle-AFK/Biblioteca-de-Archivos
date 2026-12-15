@@ -11,12 +11,7 @@ A simple web application that allows users to view and browse stored images.
 
 ## How to Run
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/PolarTurtle-AFK/Biblioteca-de-Archivos.git
-```
-2. Open index.html
+[text](https://polarturtle-afk.github.io/Biblioteca-de-Archivos/)
 
 ## Author
 
